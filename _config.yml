@@ -66,13 +66,13 @@ social-network-links:
   whatsapp: "447312041544"
   whatsapp_br: "5513996540438"
   telephone: "+447426446329"
-  mastodon: aus.social/@nara_dreams
+#  mastodon: aus.social/@nara_dreams
   bluesky: naraexperience.space
   snapchat: lylla_sin
   twitter: lylla_sin
   instagram: nara13.13
 # facebook: narinha
-  rss: true  # remove this line if you don't want to show an RSS link at the bottom
+#  rss: true  # remove this line if you don't want to show an RSS link at the bottom
 # github: daattali
 # patreon: DeanAttali
 # youtube: "@daattali"
